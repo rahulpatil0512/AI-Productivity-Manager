@@ -1,0 +1,356 @@
+{
+  "interaction_history": [
+    {
+      "intent": "add",
+      "agent": "task",
+      "timestamp": "2026-05-02T14:46:19.453793",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "list",
+      "agent": "task",
+      "timestamp": "2026-05-02T14:46:19.526596",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "create",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.550658",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "add",
+      "agent": "expense",
+      "timestamp": "2026-05-02T14:46:19.605485",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "summary",
+      "agent": "expense",
+      "timestamp": "2026-05-02T14:46:19.636404",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T14:46:19.701233",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "add",
+      "agent": "social",
+      "timestamp": "2026-05-02T14:46:19.765059",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "generate",
+      "agent": "weekly_planner",
+      "timestamp": "2026-05-02T14:46:19.812929",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "check",
+      "agent": "productivity",
+      "timestamp": "2026-05-02T14:46:19.854847",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "generate",
+      "agent": "grocery",
+      "timestamp": "2026-05-02T14:46:19.891751",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "analyze",
+      "agent": "finance",
+      "timestamp": "2026-05-02T14:46:19.918680",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.939621",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.948596",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.959569",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.968544",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.979514",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T14:46:19.989487",
+      "hour": 14,
+      "weekday": 5
+    },
+    {
+      "intent": "respond",
+      "agent": "communication",
+      "timestamp": "2026-05-02T16:22:38.043834",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "respond",
+      "agent": "communication",
+      "timestamp": "2026-05-02T16:23:09.887159",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "respond",
+      "agent": "communication",
+      "timestamp": "2026-05-02T16:28:35.824835",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "respond",
+      "agent": "communication",
+      "timestamp": "2026-05-02T16:30:25.495926",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "respond",
+      "agent": "communication",
+      "timestamp": "2026-05-02T16:36:43.453840",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "retrieve",
+      "agent": "task",
+      "timestamp": "2026-05-02T16:39:01.981478",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:40:01.638252",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:40:31.411756",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:40:44.615932",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "create_reminder",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T16:42:52.960497",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T16:43:18.933459",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "schedule_meeting",
+      "agent": "scheduler",
+      "timestamp": "2026-05-02T16:43:56.308697",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "log_expense",
+      "agent": "expense",
+      "timestamp": "2026-05-02T16:44:28.049296",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "get_spending_summary",
+      "agent": "finance",
+      "timestamp": "2026-05-02T16:44:51.297933",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:45:37.188738",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:45:50.383809",
+      "hour": 16,
+      "weekday": 5
+    },
+    {
+      "intent": "search",
+      "agent": "career",
+      "timestamp": "2026-05-02T16:46:09.121890",
+      "hour": 16,
+      "weekday": 5
+    }
+  ],
+  "12345": {
+    "history": [
+      {
+        "user": "Schedule a study session tomorrow at 3 PM for 90 minutes",
+        "bot": "✅ Scheduled *Study session*\n📅 tomorrow at 3:00 PM (1h 30m)",
+        "timestamp": "2026-05-02T14:46:19.578558"
+      },
+      {
+        "user": "I spent €8.50 at Edeka on milk and bread",
+        "bot": "💸 Logged: *EUR 8.50* at Edeka\n📂 Category: grocery\n🛒 milk, bread",
+        "timestamp": "2026-05-02T14:46:19.617453"
+      },
+      {
+        "user": "Show my spending summary",
+        "bot": "📊 *Spending Summary (May 2026)*\n💶 Total: €8.50\n\ngrocery         €  8.50  ██████████ 100%",
+        "timestamp": "2026-05-02T14:46:19.643384"
+      },
+      {
+        "user": "Find me internships in backend development",
+        "bot": "🔍 *Top job matches for you:*\n\n*Software Engineering Intern* — TechCorp GmbH\n📍 Berlin, Germany (Hybrid) | 🎯 Match: ██░░░ 50%\n🔗 https://techcorp.example.com/jobs/001\n\n*Data Science Intern* — AnalyticsAG\n📍 Munich, Germany (Remote) | 🎯 Match: ██░░░ 50%\n🔗 https://analyticsag.example.com/jobs/ds01\n\n*AI Re",
+        "timestamp": "2026-05-02T14:46:19.730153"
+      },
+      {
+        "user": "I met Maria Müller today at the Python workshop",
+        "bot": "👤 Saved: *Maria Müller* (classmate) — met at Python workshop",
+        "timestamp": "2026-05-02T14:46:19.779026"
+      },
+      {
+        "user": "Plan my week",
+        "bot": "📅 *Week of May 02 — Your Plan:*\n\n✅ This is a mocked LLM response for testing purposes.",
+        "timestamp": "2026-05-02T14:46:19.832905"
+      },
+      {
+        "user": "How is my productivity looking?",
+        "bot": "⚡ *Productivity Check*\n📋 Pending tasks: 0\n🔴 High priority: 0\n\n🎉 All clear! Great job staying on top of things.",
+        "timestamp": "2026-05-02T14:46:19.880778"
+      },
+      {
+        "user": "Generate my grocery list for this week",
+        "bot": "🛒 *Grocery List (7 days):*\n\n✅ This is a mocked LLM response for testing purposes.",
+        "timestamp": "2026-05-02T14:46:19.901725"
+      },
+      {
+        "user": "Give me finance insights",
+        "bot": "📈 *Finance Insights — May 2026*\nTotal: €8.50 | Top category: grocery\n\n✅ This is a mocked LLM response for testing purposes.",
+        "timestamp": "2026-05-02T14:46:19.919674"
+      },
+      {
+        "user": "test message",
+        "bot": "test response",
+        "timestamp": "2026-05-02T14:46:20.201467"
+      }
+    ],
+    "last_intent": "analyze",
+    "last_agent": "finance",
+    "pending_confirmation": null
+  },
+  "8641646060": {
+    "history": [
+      {
+        "user": "Remind me to study tomorrow at 7 pm",
+        "bot": "✅ Scheduled *study*\n📅 tomorrow at 7:00 PM (1h)\n\n✅ Task saved: *study*\n⏰ I'll remind you tomorrow at 7:00 PM",
+        "timestamp": "2026-05-02T16:42:53.871115"
+      },
+      {
+        "user": "Schedule a meeting today at 5 pm",
+        "bot": "Who should attend this meeting and what is the topic?",
+        "timestamp": "2026-05-02T16:43:18.936417"
+      },
+      {
+        "user": "With my friend shah",
+        "bot": "Something went wrong on my end. Try rephrasing?",
+        "timestamp": "2026-05-02T16:43:33.621657"
+      },
+      {
+        "user": "My friend and it is about expense discussion",
+        "bot": "Something went wrong on my end. Try rephrasing?\n\nGot it! Just to clarify—is the meeting with your friend Shah, and you want to discuss expenses? If so, I'll schedule it for today at 5 pm. Should I set a duration (like 30 minutes or 1 hour)?\n\n👥 *People in memory (1):*\n• *Maria Müller* — classmate | m",
+        "timestamp": "2026-05-02T16:43:58.268783"
+      },
+      {
+        "user": "I spend 10 euros at Lidl on groceries",
+        "bot": "💸 Logged: *EUR 10.00* at Lidl\n📂 Category: grocery\n🛒 groceries\n\n🛒 *Grocery List (7 days):*\n\n# 7-Day Student Grocery List\n\n**Produce** (5 items)\n- Bananas (3)\n- Apples (4)\n- Carrots (1 lb)\n- Onion (1)\n- Lettuce (1 head)\n\n**Dairy** (3 items)\n- Milk (1 gallon)\n- Eggs (1 dozen)\n- Cheese (1 block)\n\n**Grai",
+        "timestamp": "2026-05-02T16:44:31.420474"
+      },
+      {
+        "user": "How much money i have spent so far",
+        "bot": "📈 *Finance Insights — May 2026*\nTotal: €18.50 | Top category: grocery\n\n# 3 Finance Insights\n\n1. **Extremely low spending detected** – €18.50 total is unusually minimal. Verify this is complete data; missing categories like rent, transport, or utilities would skew analysis.\n\n2. **All-grocery budget**",
+        "timestamp": "2026-05-02T16:44:54.371348"
+      },
+      {
+        "user": "Find me werkstudent roles in heilbronn",
+        "bot": "No jobs found. Try different keywords.\n\n✅ Task saved: *Find werkstudent roles in Heilbronn* [career]",
+        "timestamp": "2026-05-02T16:45:38.197948"
+      },
+      {
+        "user": "Find me internships",
+        "bot": "Which location or field are you interested in for internships?",
+        "timestamp": "2026-05-02T16:45:50.386800"
+      },
+      {
+        "user": "Heilbronn, and AI domain",
+        "bot": "No jobs found. Try different keywords.",
+        "timestamp": "2026-05-02T16:45:58.471810"
+      },
+      {
+        "user": "Heilbronn",
+        "bot": "🔍 *Top job matches for you:*\n\n*Software Engineering Intern* — TechCorp GmbH\n📍 Berlin, Germany (Hybrid) | 🎯 Match: ██░░░ 50%\n🔗 https://techcorp.example.com/jobs/001\n\n*Data Science Intern* — AnalyticsAG\n📍 Munich, Germany (Remote) | 🎯 Match: ██░░░ 50%\n🔗 https://analyticsag.example.com/jobs/ds01\n\n*AI Re",
+        "timestamp": "2026-05-02T16:46:09.125848"
+      }
+    ],
+    "last_intent": "search",
+    "last_agent": "career",
+    "pending_confirmation": null
+  }
+}

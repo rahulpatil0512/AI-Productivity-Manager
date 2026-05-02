@@ -1,0 +1,31 @@
+[
+  {
+    "id": "exp_1777725979",
+    "amount": 8.5,
+    "currency": "EUR",
+    "store": "Edeka",
+    "category": "grocery",
+    "items": [
+      "milk",
+      "bread"
+    ],
+    "description": "grocery shopping",
+    "date": "2026-05-02",
+    "created_at": "2026-05-02T14:46:19.617453",
+    "from_image": false
+  },
+  {
+    "id": "exp_1777733069",
+    "amount": 10.0,
+    "currency": "EUR",
+    "store": "Lidl",
+    "category": "grocery",
+    "items": [
+      "groceries"
+    ],
+    "description": "Groceries purchase at Lidl",
+    "date": "2026-05-02",
+    "created_at": "2026-05-02T16:44:29.015189",
+    "from_image": false
+  }
+]

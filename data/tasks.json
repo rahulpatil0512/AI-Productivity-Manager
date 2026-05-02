@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tsk_1777725979505",
+    "title": "Submit assignment",
+    "category": "study",
+    "priority": "high",
+    "done": true,
+    "created_at": "2026-05-02T14:46:19.505659",
+    "remind_at": "2026-05-03T21:00:00",
+    "completed_at": "2026-05-02T14:46:19.543650"
+  },
+  {
+    "id": "tsk_1777732742826",
+    "title": "Show reminders",
+    "category": "personal",
+    "priority": "medium",
+    "done": false,
+    "created_at": "2026-05-02T16:39:02.826111",
+    "remind_at": null
+  },
+  {
+    "id": "tsk_1777732973869",
+    "title": "study",
+    "category": "other",
+    "priority": "medium",
+    "done": false,
+    "created_at": "2026-05-02T16:42:53.869120",
+    "remind_at": "2026-05-03T19:00:00"
+  },
+  {
+    "id": "tsk_1777733138196",
+    "title": "Find werkstudent roles in Heilbronn",
+    "category": "career",
+    "priority": "medium",
+    "done": false,
+    "created_at": "2026-05-02T16:45:38.196951",
+    "remind_at": null
+  }
+]

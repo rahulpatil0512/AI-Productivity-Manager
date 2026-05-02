@@ -1,0 +1,26 @@
+[
+  {
+    "id": "app_1777718216",
+    "company": "TechCorp GmbH",
+    "applied_at": "2026-05-02T10:36:56.575567",
+    "status": "applied"
+  },
+  {
+    "id": "app_1777718265",
+    "company": "TechCorp GmbH",
+    "applied_at": "2026-05-02T10:37:45.851702",
+    "status": "applied"
+  },
+  {
+    "id": "app_1777718338",
+    "company": "TechCorp GmbH",
+    "applied_at": "2026-05-02T10:38:58.083213",
+    "status": "applied"
+  },
+  {
+    "id": "app_1777725979",
+    "company": "TechCorp GmbH",
+    "applied_at": "2026-05-02T14:46:19.749101",
+    "status": "applied"
+  }
+]

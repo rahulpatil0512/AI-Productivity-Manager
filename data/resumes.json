@@ -1,0 +1,38 @@
+[
+  {
+    "id": "res_1777725979",
+    "created_at": "2026-05-02T14:46:19.687268",
+    "raw_text": "John Doe | Python, FastAPI, SQL | Intern at TechCo | BSc CS Stuttgart",
+    "name": "Test Student",
+    "email": "student@uni.de",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "experience": [
+      {
+        "role": "Intern",
+        "company": "TechCo",
+        "duration": "6 months"
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Assistant",
+        "description": "Built LLM app",
+        "tech": [
+          "Python"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "BSc CS",
+        "institution": "Uni Stuttgart",
+        "year": "2025"
+      }
+    ]
+  }
+]
